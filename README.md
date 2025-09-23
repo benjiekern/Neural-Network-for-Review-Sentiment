@@ -2,6 +2,8 @@
 
 This is a basic neural network project. It involves creating a neural network to analyze reviews (IMDB, amazon, Yelp) and determine whether the review expresses a positive or negative sentiment. 
 
+There is an associated report under the docs folder, labeled Report.pdf.
+
 ## *Prerequisites:* 
 
 Python 3.x
